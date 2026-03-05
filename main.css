@@ -1,0 +1,67 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  font-weight: 400;          /* regular body text */
+  line-height: 1.6;
+  color: #222;
+  background-color: #f9fafb;
+  padding: 2rem;
+}
+
+/* Headings – Manrope bold feels modern and friendly */
+h1, h2 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;          /* or try 800 for extra punch */
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 3.5rem;
+  color: #1a1a1a;
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #333;
+}
+
+/* Optional: use Tektur for something techy/display if you want contrast */
+.special {
+  font-family: 'Tektur', monospace;
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 0.05em;
+}
+
+/* Button example – matches that approachable feel */
+button {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #4f46e5;
+}
+
+/* Footer */
+footer {
+  margin-top: 4rem;
+  text-align: center;
+  color: #666;
+  font-size: 0.95rem;
+}
